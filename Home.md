@@ -1,1 +1,1 @@
-Welcome to the mildew-detector wiki!
+![Mildew Detector Logo](https://github.com/JoelChan13/mildew-detector/blob/main/readme_images/mildew_detector_logo.png)
