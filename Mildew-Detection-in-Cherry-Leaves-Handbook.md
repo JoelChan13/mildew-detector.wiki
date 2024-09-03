@@ -1,1 +1,0 @@
-[Handbook: Mildew Detection in Cherry Leaves](https://github.com/JoelChan13/mildew-detector/wiki/Handbook:-Mildew-Detection-in-Cherry-Leaves)
